@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Suruthi V | AI & ML Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d1330;--deep:#141c42;--gold:#d8bc7a;--ivory:#f3eee2;--mist:#aab0cc}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--ivory);font:300 17px/1.7 Jost,sans-serif}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:500;line-height:1.15}
+a{color:var(--gold);text-underline-offset:4px}a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:22px 6vw;border-bottom:1px solid #d8bc7a33}
+nav a{text-decoration:none;margin-right:20px}
+header{position:relative;min-height:80vh;display:flex;align-items:center;padding:60px 6vw;overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+header div{position:relative;max-width:640px}
+h1{font-size:clamp(3.4rem,10vw,7rem);color:var(--gold)}
+header p{font-size:1.2rem;margin:18px 0 30px}
+.btn{display:inline-block;border:1px solid var(--gold);padding:11px 26px;margin:0 10px 10px 0;text-decoration:none}
+.btn:hover{background:var(--gold);color:var(--ink)}
+section{display:grid;grid-template-columns:1fr 2.4fr;gap:40px;padding:80px 6vw;border-top:1px solid #d8bc7a33}
+h2{font-size:2.6rem;color:var(--gold)}h3{font-size:1.7rem;margin-bottom:6px}
+.item{margin-bottom:28px}.sub{color:var(--mist)}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px;margin-bottom:30px}
+nav{position:sticky;top:0;z-index:5;background:#0d1330e6;backdrop-filter:blur(10px)}section{scroll-margin-top:80px}
+h1{background:linear-gradient(100deg,#a8843f,#fbeec4 45%,#d8bc7a 60%,#a8843f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.list{list-style:none}.list li{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:20px 14px;border-bottom:1px solid #d8bc7a40;transition:background .25s,padding .25s}
+.list li:hover{background:var(--deep);padding-left:28px}.list h3{margin:0}.list span{color:var(--mist)}
+.stats{display:flex;flex-wrap:wrap;gap:40px;margin-top:24px;border-top:1px solid #d8bc7a40;padding-top:20px}.stats b{display:block;font:600 2.8rem 'Cormorant Garamond',serif;color:var(--gold)}
+footer{text-align:center;padding:60px 6vw;border-top:1px solid #d8bc7a33}
+@media(max-width:760px){section{grid-template-columns:1fr;gap:20px;padding:55px 6vw}}
+</style></head><body>
+<nav><strong>Suruthi V</strong><div><a href="#about">About</a><a href="#work">Project</a><a href="#skills">Skills</a><a href="#certs">Certificates</a><a href="#contact">Contact</a></div></nav>
+<header><canvas id="net" aria-hidden="true"></canvas><div>
+<h1>Suruthi V</h1>
+<p>First-year Computer Science and Engineering (AI &amp; ML) student at KPRIET, building my way into data science, machine learning and cloud computing.</p>
+<a class="btn" href="#work">See my project</a><a class="btn" href="https://github.com/suruti2008" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/suruthi-vinothkumar-63786743a/" target="_blank" rel="noopener">LinkedIn</a></div></header>
+<main>
+<section id="about"><h2>About</h2><div>
+<p>I am looking for internship opportunities where I can apply Python and web skills to real projects.</p>
+<p class="sub">B.E. CSE (AI &amp; ML), KPR Institute of Engineering and Technology, Coimbatore, 2026–2030</p></div></section>
+<section id="work"><h2>Project</h2><div>
+<h3>Smart Street Light Fault Detection and Monitoring</h3>
+<p class="sub">Team Green Wave, Smart Mobility and Transportation theme. ESP32, IoT, Wi-Fi.</p>
+<p>An ESP32 system that switches lamps by ambient light and monitors ten lamps with current and light sensors. Rule-based logic identifies the faulty lamp and fault type, then alerts through an OLED display, web dashboard and buzzer, including when Wi-Fi is lost.</p>
+<p>In bench tests, the prototype reached 98.5% fault identification accuracy and raised alerts in about 0.9 to 2.4 seconds.</p><div class="stats"><div><b>10</b>lamps monitored</div><div><b>98.5%</b>accuracy in bench tests</div><div><b>0.9–2.4 s</b>to raise an alert</div></div></div></section>
+<section id="skills"><h2>Skills</h2><div>
+<div class="item"><h3>Programming and web</h3><p>Python (intermediate), C and C++ (basics), HTML and CSS (basics)</p></div>
+<div class="item"><h3>Currently exploring</h3><p>Machine learning, agentic AI, MongoDB, MATLAB</p></div>
+<div class="item"><h3>Also</h3><p>Video editing. Languages: Tamil and English.</p></div>
+<div class="item"><h3>Hackathons</h3><p>Fusio26, participant. Smart India Hackathon 2026, team member on a national-level problem statement.</p></div></div></section>
+<section id="certs"><h2>Certificates</h2><ul class="list"><li><h3>Introduction to Cybersecurity</h3><span>Cisco Networking Academy</span></li><li><h3>MATLAB Onramp</h3><span>MathWorks</span></li><li><h3>AI Data Strategy</h3><span>MongoDB</span></li><li><h3>MongoDB Basics for Students</h3><span>MongoDB</span></li><li><h3>Gemini Certified Student (K12)</h3><span>Google</span></li><li><h3>Rural Outreach and Community Empowerment</h3><span>NSS Cell, KPRIET (participation)</span></li><li><h3>Agentic AI</h3><span>Webinar</span></li></ul></section>
+</main>
+<footer id="contact"><h2>Let’s work together</h2><p style="margin:14px 0 24px">Open to internships and student projects.</p>
+<a class="btn" href="mailto:suruthivinoth25@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/suruthi-vinothkumar-63786743a/">LinkedIn</a><a class="btn" href="https://github.com/suruti2008">GitHub</a></footer>
+<script>
+const c=document.getElementById('net'),x=c.getContext('2d');let P=[],m={x:-999,y:-999};
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function size(){c.width=c.offsetWidth;c.height=c.offsetHeight;P=Array.from({length:Math.min(80,c.width/16)},()=>({x:c.width*(c.width>760?.4+Math.random()*.6:Math.random()),y:Math.random()*c.height,a:Math.random()-.5,b:Math.random()-.5}))}
+function draw(){x.clearRect(0,0,c.width,c.height);const o=c.width>760?.8:.3;
+P.forEach((p,i)=>{if(!still){p.x+=p.a*.35;p.y+=p.b*.35;if(p.x<0||p.x>c.width)p.a*=-1;if(p.y<0||p.y>c.height)p.b*=-1}
+x.fillStyle=`rgba(216,188,122,${o})`;x.beginPath();x.arc(p.x,p.y,2,0,7);x.fill();
+[...P.slice(i+1),m].forEach(q=>{const k=Math.hypot(p.x-q.x,p.y-q.y);if(k<130){x.strokeStyle=`rgba(216,188,122,${(1-k/130)*o*.6})`;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}})});
+if(!still)requestAnimationFrame(draw)}
+c.parentElement.onpointermove=e=>{const r=c.getBoundingClientRect();m={x:e.clientX-r.left,y:e.clientY-r.top}};
+size();draw();addEventListener('resize',()=>{size();if(still)draw()});
+</script></body></html>
